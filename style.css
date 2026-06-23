@@ -165,5 +165,8 @@ footer div img{
 /*PSEUDO-CLASSE é recurso do CSS que permite estilizar um elemento HTML com base em um elemento especifico  ou em fatores externos, sem precisar alterar o código HTML*/
 
 header:hover{
-    background color: #FDC435;
+    background-color:  rgba(253, 196 53, 0.3)
+}
+.btn-project:hover{
+    padding:2px 2px 2px 2px #828282;
 }
