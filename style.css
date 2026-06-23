@@ -44,7 +44,7 @@ section, main{
 }
 
 footer{
-    background-image: url("img/footer");
+    background-image: url("img/parte\ de\ baixo.webp");
     background-position: center;
     background-size: cover;
     width: 100%;
@@ -58,7 +58,7 @@ h1{
 }
 .cargo{
     font-size: 20px;
-    color: #9986EC;
+    color: #FDC435;
     font-weight: 800;
     text-transform: uppercase;
 }
@@ -79,7 +79,7 @@ button, a{
     border-radius: 8px;
 }
 .btn-project{
-    background-color: #9986EC;
+    background-color: #FDC435;
     border: none;
 }
 .btn-ghost{
@@ -105,4 +105,65 @@ article{
     justify-content: center;
     align-items: center;
     padding: 40px;
+}
+#contatos{
+    flex-direction: column;
+}
+label, input{
+    display: block;
+    padding: 4px;
+}
+
+input{
+    border-radius: 8px; 
+    border: 1px solid #E8ECF4;
+    background: var(--bg-white, #fff);
+    width: 400px;
+    height: 40px;
+    margin-bottom: 24px;
+}
+
+#mensagem{
+    /* seletor de id*/
+    /* aqui estamos chamando apenas o input que tem id mensagem*/
+    height: 160px;
+}
+
+fieldset{
+    border: none;
+    display: flex;
+    flex-direction: column;
+}
+#contatos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 56px;
+    padding-left: 0;
+}
+
+footer div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p{
+    text-align: center;
+}
+.btn{
+    width: auto;
+    padding: 8px 24px;
+    align-self: flex-end;
+}
+footer div img{
+    width: 48px;
+    margin:12px;
+}
+
+/* HOVER -estilizações para quando o mouse passar sobre o elemento*/
+/*PSEUDO-CLASSE é recurso do CSS que permite estilizar um elemento HTML com base em um elemento especifico  ou em fatores externos, sem precisar alterar o código HTML*/
+
+header:hover{
+    background color: #FDC435;
 }
